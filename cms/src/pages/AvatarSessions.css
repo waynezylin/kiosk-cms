@@ -1,0 +1,121 @@
+.sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.session-item {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+.session-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.session-header:hover {
+  background-color: var(--light);
+}
+
+.session-info h3 {
+  margin: 0 0 1rem 0;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.session-info p {
+  margin: 0.5rem 0;
+  font-size: 0.875rem;
+  color: var(--secondary);
+}
+
+.session-toggle {
+  font-size: 1.5rem;
+  color: var(--secondary);
+}
+
+.session-details {
+  padding: 1.5rem;
+  background-color: var(--light);
+}
+
+.session-details h4 {
+  margin: 0 0 1rem 0;
+}
+
+.messages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.message {
+  padding: 0.75rem 1rem;
+  border-radius: 0.375rem;
+  background: white;
+  border-left: 4px solid var(--secondary);
+}
+
+.message.user {
+  border-left-color: var(--primary);
+  background-color: #ecf0ff;
+}
+
+.message.avatar {
+  border-left-color: var(--success);
+  background-color: #ecfdf5;
+}
+
+.message-sender {
+  display: block;
+  font-weight: 600;
+  font-size: 0.75rem;
+  color: var(--secondary);
+  margin-bottom: 0.25rem;
+}
+
+.message-text {
+  margin: 0.5rem 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.message-time {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--secondary);
+  margin-top: 0.5rem;
+}
+
+.text-muted {
+  color: var(--secondary);
+  font-size: 0.875rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-left: 0.5rem;
+}
+
+.badge-success {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.badge-danger {
+  background-color: #fee2e2;
+  color: #991b1b;
+}

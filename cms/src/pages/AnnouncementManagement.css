@@ -1,0 +1,93 @@
+.announcements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.announcement-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.announcement-card .card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.announcement-card .card-header h3 {
+  margin: 0;
+  flex: 1;
+}
+
+.announcement-card .card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.announcement-text {
+  font-size: 0.875rem;
+  color: var(--dark);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.announcement-meta {
+  background-color: var(--light);
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  margin-bottom: 1rem;
+}
+
+.announcement-meta p {
+  margin: 0.25rem 0;
+  font-size: 0.75rem;
+  color: var(--secondary);
+}
+
+.announcement-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: auto;
+  flex-wrap: wrap;
+}
+
+.announcement-actions .btn {
+  flex: 1;
+  min-width: 80px;
+}
+
+small {
+  display: block;
+  margin-top: 0.5rem;
+  color: var(--secondary);
+  font-size: 0.75rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.form-actions .btn {
+  flex: 1;
+}
+
+.mb-3 {
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .announcements-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .announcement-actions .btn {
+    flex: 1;
+  }
+}
